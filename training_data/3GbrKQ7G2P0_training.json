@@ -1,0 +1,23 @@
+{
+  "video_id": "3GbrKQ7G2P0",
+  "timestamp": "2026-05-29T16:32:58.903435",
+  "title": "Create and Set Up a ROS2 Workspace - ROS2 Tutorial 3",
+  "channel": "Robotics Back-End",
+  "duration": 498,
+  "tags": [
+    "ros2 workspace",
+    "ros2 catkin",
+    "ros2",
+    "ros2 course",
+    "ros2 tutorial",
+    "ros2 humble",
+    "robotics back-end"
+  ],
+  "video_type": "lecture_slides",
+  "threshold_used": 0.015,
+  "scores_mean": 0.0035,
+  "scores_std": 0.0114,
+  "scores_max": 0.0565,
+  "frames_captured": 27,
+  "user_feedback": null
+}
